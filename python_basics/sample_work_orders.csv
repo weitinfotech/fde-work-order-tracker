@@ -1,0 +1,8 @@
+id, title, status, equipment_id, hours_spent
+WO-001, Inspect pump, open, EQ-100,2.5
+WO-002,Replace filter, closed, EQ-200,4
+WO-003,Repair pump, open, EQ-100,3.5
+WO-004,Check motor, in_progress, EQ-300,2
+WO-005, Replace bearing, closed, EQ-200,5
+WO-006,Invalid hours, open, EQ-400,wrong
+WO-007,Missing equipment, open,,3
